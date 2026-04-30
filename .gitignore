@@ -1,0 +1,6 @@
+images/
+leaves.zip
+*.zip
+__pycache__/
+*.pyc
+.superpowers/
